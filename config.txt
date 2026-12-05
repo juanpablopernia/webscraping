@@ -1,0 +1,12 @@
+[download]
+# URL de la página que contiene los enlaces.
+url = https://example.org/documents/
+# Expresión regular aplicada a la URL de cada enlace.
+link_pattern = (?i)\.pdf(?:$|[?#])
+# Extensiones admitidas (separadas por coma).
+extensions = pdf
+output_dir = downloads
+timeout = 30
+delay = 1
+# Límite de tamaño por documento (MB).
+max_mb = 50
